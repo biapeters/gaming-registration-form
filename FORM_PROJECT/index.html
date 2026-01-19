@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro para Campeonato de Games</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Banner -->
+    <header class="header">
+        <h1>Cadastro para Campeonato de Games</h1>
+    </header>
+
+    <!-- Conteúdo -->
+    <main class="container">
+        <section class="form-header">
+            <p>Formulário</p>
+        </section>
+
+        <form class="form-body" action="#" method="post">
+            <h2 class="form-title">Inscreva-se agora!</h2>
+            <p>Complete o formulário abaixo para se inscrever no campeonato.</p>
+
+            <!-- Nickname -->
+            <div class="box-input">
+                <label for="nickname">
+                    Nickname do jogador <span class="required-field">*</span>
+                </label>
+                <input
+                    type="text"
+                    id="nickname"
+                    name="nickname"
+                    placeholder="Seu nickname no jogo"
+                    minlength="3"
+                    maxlength="20"
+                    required
+                    aria-required="true"
+                >
+            </div>
+
+            <!-- Jogo favorito -->
+            <div class="box-input">
+                <label for="game">
+                    Jogo favorito <span class="required-field">*</span>
+                </label>
+                <input
+                    type="text"
+                    id="game"
+                    name="game"
+                    placeholder="Digite o nome do jogo"
+                    minlength="3"
+                    maxlength="30"
+                    required
+                >
+            </div>
+
+            <!-- Descrição -->
+            <div class="box-input">
+                <label for="description">
+                    Descrição do jogador <span class="required-field">*</span>
+                </label>
+                <textarea
+                    id="description"
+                    name="description"
+                    placeholder="Fale um pouco sobre você como jogador"
+                    rows="4"
+                    maxlength="300"
+                    required
+                ></textarea>
+            </div>
+
+            <!-- Plataforma -->
+            <fieldset class="box-input field-group">
+                <legend>Plataforma <span class="required-field">*</span></legend>
+
+                <label><input type="radio" name="platform" value="pc" required> PC</label>
+                <label><input type="radio" name="platform" value="playstation"> PlayStation</label>
+                <label><input type="radio" name="platform" value="xbox"> Xbox</label>
+                <label><input type="radio" name="platform" value="mobile"> Mobile</label>
+            </fieldset>
+
+            <!-- Nível -->
+            <fieldset class="box-input field-group">
+                <legend>Nível de habilidade <span class="required-field">*</span></legend>
+
+                <label><input type="radio" name="skill" value="beginner" required> Iniciante</label>
+                <label><input type="radio" name="skill" value="intermediate"> Intermediário</label>
+                <label><input type="radio" name="skill" value="advanced"> Avançado</label>
+            </fieldset>
+
+            <!-- Disponibilidade -->
+            <fieldset class="box-input field-group">
+                <legend>Disponibilidade de horário <span class="required-field">*</span></legend>
+
+                <label><input type="checkbox" name="availability[]" value="morning"> Manhã</label>
+                <label><input type="checkbox" name="availability[]" value="afternoon"> Tarde</label>
+                <label><input type="checkbox" name="availability[]" value="evening"> Noite</label>
+            </fieldset>
+
+            <!-- Botão -->
+            <div class="box-input">
+                <button type="submit" class="btn-submit">Enviar inscrição</button>
+            </div>
+        </form>
+    </main>
+
+</body>
+</html>
